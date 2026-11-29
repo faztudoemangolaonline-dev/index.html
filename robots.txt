@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://faztudoemangolaonline-dev.github.io/index.html/sitemap.xml
